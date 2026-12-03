@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
 <title>Halo Residences · Don't Be Mad · Jürgen Production House</title>
-<meta name="description" content="A two-minute landscape film concept for Halo Residences, Paradise Point.">
+<meta name="description" content="A two-minute landscape film for Halo Residences, Paradise Point.">
 <meta property="og:title" content="Halo Residences · Don't Be Mad">
-<meta property="og:description" content="A two-minute film told in text messages. Concept by Jürgen Production House.">
+<meta property="og:description" content="A two-minute film told in text messages. By Jürgen Production House.">
 <meta property="og:image" content="img/hero.jpg">
 <link rel="icon" href="img/favicon-32.png">
 <link rel="preload" href="allroundgothic.woff2" as="font" type="font/woff2" crossorigin>
@@ -154,6 +154,12 @@ dialog .sheets .cap{font:500 11px/1 var(--f-body);letter-spacing:.2em;text-trans
 .split img{width:100%;aspect-ratio:4/3;object-fit:cover}
 @media (max-width:820px){.split{grid-template-columns:1fr}}
 
+/* approve */
+.approve{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:40px}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 28px;border:1px solid rgba(241,238,234,.4);color:var(--sand);text-decoration:none;font:500 12px/1 var(--f-body);letter-spacing:.2em;text-transform:uppercase;transition:background .25s var(--ease),border-color .25s var(--ease)}
+.btn:hover{border-color:var(--sand)}
+.btn.solid{background:var(--sunset);border-color:var(--sunset);color:#fff}
+.btn.solid:hover{background:var(--sunset-deep);border-color:var(--sunset-deep)}
 /* confirm */
 .confirm{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:48px}
 .confirm div{border:1px solid var(--night-line);padding:24px 22px}
@@ -178,7 +184,7 @@ footer a:hover{color:var(--sand)}
 <header class="bar">
   <div class="wrap">
     <img src="img/jph-logo-white.png" alt="Jürgen Production House">
-    <span class="label">Concept · Halo Residences</span>
+    <span class="label">Film treatment · Halo Residences</span>
   </div>
 </header>
 
@@ -197,7 +203,7 @@ footer a:hover{color:var(--sand)}
     <span class="label">The idea</span>
     <div class="rule"></div>
     <p>A couple's text messages carry the story from her first look inside Halo to their decision at the very end. She shows us the residence. He shows us Paradise Point. Between the messages, both get room to breathe.</p>
-    <p>Built on "Should We?", reworked for the full two minutes. The residence and Paradise Point are filmed for real. The couple and the barista are added with AI, so there are no actors on the day.</p>
+    <p>The residence and Paradise Point are filmed for real. The couple and the barista are created with AI.</p>
     <div class="two">
       <div><div class="k">Her thread · the residence</div><p>Arrival, the lift, living, kitchen, bedroom, ensuite, and finally the rooftop.</p></div>
       <div><div class="k">His thread · the location</div><p>The Broadwater at dawn, the foreshore, the café strip. They meet on the roof.</p></div>
@@ -302,7 +308,7 @@ footer a:hover{color:var(--sand)}
 </section>
 
 <dialog id="sheets" aria-label="Character sheets">
-  <div class="dh"><span class="label" id="sheets-title">Option</span><button class="close" type="button">Close</button></div>
+  <div class="dh"><span class="label" id="sheets-title">The couple</span><button class="close" type="button">Close</button></div>
   <div class="sheets"><div class="cap">Her</div><img id="s-her" alt="Her character sheet"><div class="cap">Him</div><img id="s-him" alt="His character sheet"></div>
 </dialog>
 
@@ -330,28 +336,29 @@ footer a:hover{color:var(--sand)}
   <div class="wrap narrow">
     <span class="label">For the shoot</span>
     <div class="rule"></div>
-    <h2>A smaller, faster shoot day</h2>
+    <h2>The shoot day</h2>
     <ul class="list">
-      <li><b>His morning</b><span>Drone plates of the glassy Broadwater, plus plates of the foreshore and the beach where he comes in. No paddling shots: he is already back on the sand.</span></li>
-      <li><b>Rooftop</b><span>The spa filled and running, the sauna warm enough for real steam when the door opens.</span></li>
-      <li><b>Café</b><span>Permission to film plates at one café on the strip: the counter, a table and the street. About 30 minutes.</span></li>
-      <li><b>Agent</b><span>Name or number for her final message, to match the end card.</span></li>
-      <li><b>Schedule</b><span>Dawn drone and water first, interiors through the morning, the rooftop in the best light we can get.</span></li>
-      <li><b>Phones</b><span>No screens to film. The bubbles are designed in the edit, in a Halo style.</span></li>
+      <li><b>His morning</b><span>Drone over the glassy Broadwater at dawn, then the foreshore and the beach where he comes in from his paddle.</span></li>
+      <li><b>Rooftop</b><span>The spa running and the sauna warm, so the steam on screen is real.</span></li>
+      <li><b>Café</b><span>One café on the strip: the counter, a table and the street.</span></li>
+      <li><b>Agent</b><span>The agent's details appear in her final message and on the end card.</span></li>
+      <li><b>Schedule</b><span>Dawn drone and water first, interiors through the morning, the rooftop in the best light of the day.</span></li>
+      <li><b>Phones</b><span>The message bubbles are designed in the edit, in a Halo style.</span></li>
     </ul>
   </div>
 </section>
 
-<section class="night">
-  <div class="wrap">
-    <span class="label">To confirm with Les</span>
-    <div class="rule"></div>
-    <h2>Three quick answers and we're set</h2>
-    <div class="confirm">
-      <div><div class="n">01</div><p>What the rooftop spa looks like.</p></div>
-      <div><div class="n">02</div><p>Whether the sauna door is glass or solid.</p></div>
-      <div><div class="n">03</div><p>Happy for the couple to be AI while the residence is all real footage.</p></div>
+<section class="night" id="approve">
+  <div class="wrap narrow" style="text-align:center">
+    <span class="label">Your sign-off</span>
+    <div class="rule" style="margin-inline:auto"></div>
+    <h2>Happy with the couple?</h2>
+    <p style="margin-top:22px;color:var(--night-dim);font-size:18px">The film is planned and ready for the shoot. All we need from you is a yes on the cast, or a note if you'd like different characters.</p>
+    <div class="approve">
+      <a class="btn solid" href="mailto:jhansen@jurgenproductionhouse.com.au?subject=Halo%20Residences%20%E2%80%93%20couple%20approved&body=Hi%20J%C3%BCrgen%2C%0A%0AHappy%20with%20the%20couple.%20Approved.%0A">Approve the couple</a>
+      <a class="btn" href="mailto:jhansen@jurgenproductionhouse.com.au?subject=Halo%20Residences%20%E2%80%93%20different%20characters%20please&body=Hi%20J%C3%BCrgen%2C%0A%0AI%27d%20like%20different%20characters.%20Notes%3A%0A%0A">I'd like different characters</a>
     </div>
+    <p style="margin-top:18px;font-size:13px;color:rgba(241,238,234,.45)">Or simply reply to Jürgen on 0426 573 420.</p>
   </div>
 </section>
 
