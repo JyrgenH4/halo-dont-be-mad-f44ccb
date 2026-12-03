@@ -116,6 +116,14 @@ h2{font-size:clamp(30px,4.2vw,52px);line-height:1.05}
 .opt p{font-size:15px;color:var(--ink-2);line-height:1.6}
 .opt button{margin-top:auto;align-self:flex-start;font:500 11px/1 var(--f-body);letter-spacing:.2em;text-transform:uppercase;background:none;border:0;border-bottom:1px solid var(--sunset);padding:10px 0 8px;color:var(--ink);cursor:pointer}
 .opt button:hover{color:var(--sunset)}
+.couple{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,2.4vw,32px);margin-top:56px;max-width:1000px}
+.couple figure{margin:0}
+.couple img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%}
+.couple figcaption{margin-top:16px;font-size:15px;color:var(--ink-2);line-height:1.6}
+.couple figcaption b{display:block;font-family:var(--f-head);font-weight:400;text-transform:uppercase;letter-spacing:.08em;color:var(--ink);font-size:17px;margin-bottom:4px}
+@media (max-width:560px){.couple{grid-template-columns:1fr}}
+.sheetbtn{margin-top:30px;font:500 11px/1 var(--f-body);letter-spacing:.2em;text-transform:uppercase;background:none;border:0;border-bottom:1px solid var(--sunset);padding:10px 0 8px;color:var(--ink);cursor:pointer}
+.sheetbtn:hover{color:var(--sunset)}
 .note{margin-top:34px;font-size:14px;color:var(--ink-2);max-width:760px}
 
 dialog{border:0;padding:0;background:var(--night);color:var(--sand);width:min(1400px,94vw);max-height:92vh;overflow:auto}
@@ -147,7 +155,7 @@ dialog .sheets .cap{font:500 11px/1 var(--f-body);letter-spacing:.2em;text-trans
 @media (max-width:820px){.split{grid-template-columns:1fr}}
 
 /* confirm */
-.confirm{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:48px}
+.confirm{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:48px}
 .confirm div{border:1px solid var(--night-line);padding:24px 22px}
 .confirm .n{font-family:var(--f-head);color:var(--sunset-soft);font-size:13px;letter-spacing:.2em}
 .confirm p{margin-top:12px;color:var(--sand);font-size:16px}
@@ -212,9 +220,9 @@ footer a:hover{color:var(--sand)}
       </div>
       <div>
         <div class="beat reveal"><div class="t">0:00</div><div><div class="pic">Dawn drone over the Broadwater, slowly finding Paradise Point with the river on both sides and South Stradbroke on the horizon.</div><div class="silent">No text</div></div></div>
-        <div class="beat reveal"><div class="t">0:10</div><div><div class="pic">Him on the glassy Broadwater: paddleboard, or his boat if we can get one. Water, light, pelicans.</div><div class="bubbles"><div class="bub him"><small>Him</small>Coffee at 8?</div></div></div></div>
+        <div class="beat reveal"><div class="t">0:10</div><div><div class="pic">Him on the foreshore, just back from a paddle: board on the sand, wet hair, towel over his shoulder, the glassy Broadwater behind him.</div><div class="bubbles"><div class="bub him"><small>Him</small>Coffee at 8?</div></div></div></div>
         <div class="beat reveal"><div class="t">0:16</div><div><div class="pic">Her car turns into Halo. She plugs it into the EV charger.</div><div class="bubbles"><div class="bub her"><small>Her</small>Might be late. Inspection first.</div></div></div></div>
-        <div class="beat reveal"><div class="t">0:22</div><div><div class="pic">Him on the water. He reads it and smiles.</div><div class="bubbles"><div class="bub him"><small>Him</small>Don't fall in love.</div></div></div></div>
+        <div class="beat reveal"><div class="t">0:22</div><div><div class="pic">Him, sitting on the board at the water's edge. He reads it and smiles.</div><div class="bubbles"><div class="bub him"><small>Him</small>Don't fall in love.</div></div></div></div>
         <div class="beat reveal"><div class="t">0:26</div><div><div class="pic">Front door, entry. She steps into the lift and the doors close.</div><div class="silent">No text</div></div></div>
       </div>
     </div>
@@ -234,7 +242,7 @@ footer a:hover{color:var(--sand)}
         <div class="beat reveal"><div class="t">0:35</div><div><div class="pic">The lift doors open on the living level. Light across the floor; she walks in slowly.</div><div class="silent">No text</div></div></div>
         <div class="beat reveal"><div class="t">0:42</div><div><div class="pic">Kitchen: stone, joinery, her fingertips along the island, the craftsmanship up close.</div><div class="silent">No text</div></div></div>
         <div class="beat reveal"><div class="t">0:52</div><div><div class="pic">She stops at the glass. The water beyond the kitchen. A long hold.</div><div class="bubbles"><div class="bub her"><small>Her</small>Don't be mad.</div></div></div></div>
-        <div class="beat reveal"><div class="t">0:58</div><div><div class="pic">Him, back on the foreshore, board under his arm, reading his phone.</div><div class="bubbles"><div class="bub him"><small>Him</small>…you fell in love.</div></div></div></div>
+        <div class="beat reveal"><div class="t">0:58</div><div><div class="pic">Him, walking up from the beach with the board under his arm, reading his phone.</div><div class="bubbles"><div class="bub him"><small>Him</small>…you fell in love.</div></div></div></div>
         <div class="beat reveal"><div class="t">1:01</div><div><div class="pic">She sends a photo. It grows out of the bubble to fill the screen and becomes the living-area footage.</div><div class="bubbles"><div class="bub her"><small>Her</small>📷 Photo</div></div></div></div>
         <div class="beat reveal"><div class="t">1:05</div><div><div class="pic">The terrace, the outlook. He stops walking.</div><div class="bubbles"><div class="bub him"><small>Him</small>That's the water?? From the KITCHEN??</div></div></div></div>
         <div class="beat reveal"><div class="t">1:10</div><div><div class="pic">Main bedroom, ensuite, a hand on the brass tap, a robe on the hook.</div><div class="silent">No text</div></div></div>
@@ -281,35 +289,14 @@ footer a:hover{color:var(--sand)}
   <div class="wrap">
     <span class="label">The couple</span>
     <div class="rule"></div>
-    <h2 style="max-width:760px">Three casting options</h2>
-    <p class="intro" style="margin-top:22px;max-width:720px;color:var(--ink-2);font-size:18px">Attractive, natural and believable as Halo buyers. Relaxed luxury, nothing staged. Pick a couple and we lock the faces, wardrobe and props for every shot.</p>
+    <h2 style="max-width:760px">Meet the couple</h2>
+    <p class="intro" style="margin-top:22px;max-width:720px;color:var(--ink-2);font-size:18px">Attractive, natural and believable as Halo buyers. Relaxed luxury, nothing staged: salt, linen and a slow Saturday morning.</p>
 
-    <div class="cast">
-      <article class="opt">
-        <div class="pair"><img src="img/cast/a-her-face.jpg" alt="Option A, her" loading="lazy"><img src="img/cast/a-him-face.jpg" alt="Option A, him" loading="lazy"></div>
-        <div class="body">
-          <h3>A · Salt &amp; linen</h3>
-          <p>Her: white linen shirt, sand linen trousers, tan slides, gold hoops. Him: oatmeal linen shirt open over a white tee, navy swim shorts, leather sandals.</p>
-          <button type="button" data-opt="a">View full sheets</button>
-        </div>
-      </article>
-      <article class="opt">
-        <div class="pair"><img src="img/cast/b-her-face.jpg" alt="Option B, her" loading="lazy"><img src="img/cast/b-him-face.jpg" alt="Option B, him" loading="lazy"></div>
-        <div class="body">
-          <h3>B · Broadwater Sunday</h3>
-          <p>Her: cream knit polo, white wide-leg trousers, white sneakers, tortoiseshell sunnies. Him: navy overshirt, white tee, stone shorts, suede loafers.</p>
-          <button type="button" data-opt="b">View full sheets</button>
-        </div>
-      </article>
-      <article class="opt">
-        <div class="pair"><img src="img/cast/c-her-face.jpg" alt="Option C, her" loading="lazy"><img src="img/cast/c-him-face.jpg" alt="Option C, him" loading="lazy"></div>
-        <div class="body">
-          <h3>C · Riviera</h3>
-          <p>Her: black ribbed tank, camel cashmere cardigan, ecru jeans, black loafers. Him: navy knit polo, off-white swim shorts, tan suede slip-ons.</p>
-          <button type="button" data-opt="c">View full sheets</button>
-        </div>
-      </article>
+    <div class="couple">
+      <figure><img src="img/cast/a-her-face.jpg" alt="Her" loading="lazy"><figcaption><b>Her</b>White linen shirt with the sleeves rolled, sand linen trousers, tan leather slides, gold hoops and a slim gold watch.</figcaption></figure>
+      <figure><img src="img/cast/a-him-face.jpg" alt="Him" loading="lazy"><figcaption><b>Him</b>Just back from a paddle: oatmeal linen shirt open over a white tee, navy swim shorts, leather sandals, steel watch.</figcaption></figure>
     </div>
+    <button type="button" class="sheetbtn" data-opt="a">View full character sheets</button>
     <p class="note">These are AI-generated people, not real persons.</p>
   </div>
 </section>
@@ -345,7 +332,7 @@ footer a:hover{color:var(--sand)}
     <div class="rule"></div>
     <h2>A smaller, faster shoot day</h2>
     <ul class="list">
-      <li><b>His morning</b><span>Drone and long-lens plates of the glassy Broadwater, the foreshore and the jetty.</span></li>
+      <li><b>His morning</b><span>Drone plates of the glassy Broadwater, plus plates of the foreshore and the beach where he comes in. No paddling shots: he is already back on the sand.</span></li>
       <li><b>Rooftop</b><span>The spa filled and running, the sauna warm enough for real steam when the door opens.</span></li>
       <li><b>Café</b><span>Permission to film plates at one café on the strip: the counter, a table and the street. About 30 minutes.</span></li>
       <li><b>Agent</b><span>Name or number for her final message, to match the end card.</span></li>
@@ -359,12 +346,11 @@ footer a:hover{color:var(--sand)}
   <div class="wrap">
     <span class="label">To confirm with Les</span>
     <div class="rule"></div>
-    <h2>Four quick answers and we're set</h2>
+    <h2>Three quick answers and we're set</h2>
     <div class="confirm">
       <div><div class="n">01</div><p>What the rooftop spa looks like.</p></div>
       <div><div class="n">02</div><p>Whether the sauna door is glass or solid.</p></div>
       <div><div class="n">03</div><p>Happy for the couple to be AI while the residence is all real footage.</p></div>
-      <div><div class="n">04</div><p>Which couple: A, B or C.</p></div>
     </div>
   </div>
 </section>
@@ -384,7 +370,7 @@ footer a:hover{color:var(--sand)}
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 const dlg=document.getElementById('sheets');
-const names={a:'Option A · Salt & linen',b:'Option B · Broadwater Sunday',c:'Option C · Riviera'};
+const names={a:'The couple'};
 document.querySelectorAll('[data-opt]').forEach(b=>b.addEventListener('click',()=>{
   const o=b.dataset.opt;document.getElementById('sheets-title').textContent=names[o];
   document.getElementById('s-her').src='img/cast/'+o+'-her-sheet.jpg';
