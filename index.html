@@ -154,6 +154,19 @@ dialog .sheets .cap{font:500 11px/1 var(--f-body);letter-spacing:.2em;text-trans
 .split img{width:100%;aspect-ratio:4/3;object-fit:cover}
 @media (max-width:820px){.split{grid-template-columns:1fr}}
 
+/* investment */
+.prices{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:clamp(14px,2vw,24px);margin-top:48px;align-items:stretch}
+.price{border:1px solid var(--line);background:#fff;padding:30px 28px 32px;display:flex;flex-direction:column}
+.price.main{background:var(--night);color:var(--sand);border-color:var(--night)}
+.price .tag{font:500 11px/1.3 var(--f-body);letter-spacing:.22em;text-transform:uppercase;color:var(--sunset)}
+.price.main .tag{color:var(--sunset-soft)}
+.price h3{font-size:22px;margin:14px 0 6px}
+.price .amt{font-family:var(--f-head);font-size:clamp(38px,4vw,52px);line-height:1.1;margin:6px 0 20px;letter-spacing:.01em}
+.price ul{list-style:none;padding:0;margin:auto 0 0;display:grid;gap:10px;font-size:15px;color:var(--ink-2)}
+.price.main ul{color:var(--night-dim)}
+.price li{padding-top:10px;border-top:1px solid var(--line)}
+.price.main li{border-top-color:var(--night-line)}
+@media (max-width:900px){.prices{grid-template-columns:1fr;max-width:560px}}
 /* approve */
 .approve{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:40px}
 .btn{display:inline-flex;align-items:center;min-height:52px;padding:0 28px;border:1px solid rgba(241,238,234,.4);color:var(--sand);text-decoration:none;font:500 12px/1 var(--f-body);letter-spacing:.2em;text-transform:uppercase;transition:background .25s var(--ease),border-color .25s var(--ease)}
@@ -194,7 +207,7 @@ footer a:hover{color:var(--sand)}
     <span class="label">Halo Residences · Paradise Point</span>
     <h1>Don't<br>Be Mad</h1>
     <p class="lede">A two-minute landscape film told in text messages. One couple, one morning, and the decision that lands in the last ten seconds.</p>
-    <div class="meta"><span>2:00 landscape</span><span>25–30 s vertical cut-down</span><span>December 2026</span></div>
+    <div class="meta"><span>2:00 landscape</span><span>Optional vertical reel</span><span>December 2026</span></div>
   </div>
 </section>
 
@@ -327,7 +340,7 @@ footer a:hover{color:var(--sand)}
     </div>
     <div>
       <img src="img/hero.jpg" alt="Halo Residences exterior" loading="lazy" style="object-position:60% 40%">
-      <p style="margin-top:18px;color:var(--ink-2);font-size:15px"><b style="font-weight:500;color:var(--ink)">Reel cut-down.</b> The same story fits a 25–30 s vertical for Instagram: it opens on "Don't be mad" and jumps from the kitchen straight to the rooftop.</p>
+      <p style="margin-top:18px;color:var(--ink-2);font-size:15px"><b style="font-weight:500;color:var(--ink)">Optional reel.</b> The same story cuts down to a 25–30 s vertical for Instagram, opening on "Don't be mad" and jumping from the kitchen straight to the rooftop. Or we create a completely new reel concept. See the investment below.</p>
     </div>
   </div>
 </section>
@@ -345,6 +358,46 @@ footer a:hover{color:var(--sand)}
       <li><b>Schedule</b><span>Dawn drone and water first, interiors through the morning, the rooftop in the best light of the day.</span></li>
       <li><b>Phones</b><span>The message bubbles are designed in the edit, in a Halo style.</span></li>
     </ul>
+  </div>
+</section>
+
+<section class="tight" id="investment">
+  <div class="wrap">
+    <span class="label">Investment</span>
+    <div class="rule"></div>
+    <h2>The film, plus an optional reel</h2>
+    <div class="prices">
+      <div class="price main">
+        <div class="tag">The film</div>
+        <h3>Don't Be Mad</h3>
+        <div class="amt">$3,950</div>
+        <ul>
+          <li>Two-minute landscape film</li>
+          <li>Shoot day at Halo and Paradise Point, including drone</li>
+          <li>The couple and the barista created with AI</li>
+          <li>Message design, edit, colour, music and sound design</li>
+        </ul>
+      </div>
+      <div class="price">
+        <div class="tag">Optional reel</div>
+        <h3>New reel concept</h3>
+        <div class="amt">$1,550</div>
+        <ul>
+          <li>A completely new vertical reel with its own idea</li>
+          <li>Made for Instagram and TikTok</li>
+        </ul>
+      </div>
+      <div class="price">
+        <div class="tag">Optional reel</div>
+        <h3>Cut-down reel</h3>
+        <div class="amt">$750</div>
+        <ul>
+          <li>A 25–30 s vertical cut from the film</li>
+          <li>Opens on "Don't be mad", ends on Halo</li>
+        </ul>
+      </div>
+    </div>
+    <p class="note">All prices in AUD, GST inclusive.</p>
   </div>
 </section>
 
